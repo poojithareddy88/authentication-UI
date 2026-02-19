@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Authentication UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+
+        <h2 id="formTitle">Login</h2>
+
+        <form id="authForm">
+
+            <div class="input-group" id="nameField" style="display: none;">
+                <input type="text" id="name" placeholder="Full Name">
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle-password" onclick="togglePassword()">👁</span>
+            </div>
+
+            <button type="submit" id="submitBtn">Login</button>
+
+            <p class="toggle-text">
+                <span id="toggleMessage">Don't have an account?</span>
+                <a href="#" onclick="toggleForm(event)">Register</a>
+            </p>
+
+            <p id="message" class="message"></p>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
